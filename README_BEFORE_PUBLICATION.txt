@@ -4,7 +4,7 @@ This is a preserved website, not an operational service. Built from the newer 20
 
 Open index.html for 2008 green-white homepage.
 Open archive-about.html for historical introduction.
-Open archive-articles.html for index of recovered article pages.
+Open ship-sea-essays/maritime-shipping-essays-articles.htm for index of recovered article pages.
 Open photogallery/index.htm for historical photo gallery.
 
 BEFORE PUBLISHING:
