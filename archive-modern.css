@@ -1,1 +1,20 @@
-body{margin:0;background:#f8faf7;color:#1a2922;font:17px/1.6 Georgia,serif}main{max-width:850px;margin:35px auto;padding:25px 35px;background:white;border:1px solid #cbd6cb}h1,h2{font-family:Arial,sans-serif;color:#165b38}h1{font-size:2.1em}h2{font-size:1.22em}nav{font:14px Arial,sans-serif;background:#eaf3ed;padding:12px}a{color:#12613c}li{margin:.5em 0}@media(max-width:700px){main{margin:0;padding:20px}}
+/* Archive pages styled to resemble PakistaniMaritime.com's original 2008 green-and-white design. */
+:root{--pm-green:#009966;--pm-dark:#006b49;--pm-border:#bbd5c3;--pm-gray:#626868}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#303b35;font:14px/1.6 Arial,Helvetica,sans-serif}
+a{color:#00764c}a:hover{text-decoration:underline}
+.archive-sitehead{padding:15px 18px 10px;border-top:4px solid var(--pm-green);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.archive-brand{text-decoration:none;color:#666;font-size:27px;font-weight:bold;letter-spacing:-1.2px;line-height:1.1}
+.archive-brand span{color:var(--pm-green);font-weight:normal}
+.archive-subtitle{font:10px Arial,sans-serif;color:#777;letter-spacing:.5px}
+.archive-topnav{background:var(--pm-green);display:flex;flex-wrap:wrap;gap:0;padding:0 9px}
+.archive-topnav a{display:inline-block;padding:8px 15px;color:#fff;font:12px Arial,sans-serif;text-decoration:none}
+.archive-topnav a:hover,.archive-topnav a:focus{background:var(--pm-dark);text-decoration:underline}
+.archive-topnav .current{margin-left:auto;background:#666}
+.archive-notice{background:#e7f3e7;color:#234630;border:1px solid var(--pm-border);padding:10px 14px;font:12px/1.6 Arial,sans-serif}
+.archive-notice a{font-weight:bold;color:#07573d}
+main{max-width:930px;margin:20px auto 50px;padding:24px 32px;border:1px solid #d3dfd6;background:#fff}
+h1,h2,h3{color:var(--pm-dark);font-family:Arial,Helvetica,sans-serif}
+h1{font-size:25px;margin-top:0;border-bottom:2px solid var(--pm-green);padding-bottom:10px}
+h2{font-size:18px}p{margin:13px 0}li{margin:7px 0}ul{padding-left:23px}footer{border-top:1px solid var(--pm-border);padding:17px;margin:25px auto 0;text-align:center;font:12px Arial,sans-serif;color:#666}
+@media(max-width:650px){main{margin:10px;padding:16px}.archive-topnav a{padding:9px}.archive-sitehead{padding:12px}.archive-brand{font-size:22px}.archive-topnav .current{margin-left:0}}

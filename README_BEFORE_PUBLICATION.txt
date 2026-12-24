@@ -24,3 +24,5 @@ Changes from previous review copy:
 - original files remain available only in separate private ZIPs
 
 NOTE: historical content attribution retained. Public publication requires owner's independent privacy and rights review.
+
+Updated 24 Dec 2026: Current website link on all HTML pages: https://qaisarqayyum.wordpress.com/; archive-about/archive-articles/archive-return styled to match original green-and-white site.
