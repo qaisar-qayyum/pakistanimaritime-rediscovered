@@ -1,0 +1,16 @@
+a:link {
+	color: #FFFFCC;
+	text-decoration: none;
+}
+a:visited {
+	color: #CCCCCC;
+	text-decoration: none;
+}
+a:hover {
+	color: #FFFF00;
+	text-decoration: underline overline;
+}
+a:active {
+	color: #999999;
+	text-decoration: underline;
+}
